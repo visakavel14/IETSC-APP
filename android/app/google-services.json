@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "653799991162",
+    "project_id": "ietsc-14d95",
+    "storage_bucket": "ietsc-14d95.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:653799991162:android:91c85237b33f4df3ac18c3",
+        "android_client_info": {
+          "package_name": "com.example.ietsc_app_mod1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBkeXUi4AVQYenneexoryUx9ZDr8I4zjY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
